@@ -1,0 +1,14 @@
+{"role": "planner", "chapter_id": null, "attempt": null, "provider": "mock:mock-deterministic-v1", "prompt_sha256_16": "029c6d26c366230d", "latency_ms": 0.4, "ok": true, "parse_try": 0}
+{"role": "drafter", "chapter_id": "ch01", "attempt": 0, "provider": "mock:mock-deterministic-v1", "prompt_sha256_16": "6f6142b1c521630a", "latency_ms": 0.1, "ok": true, "parse_try": 0}
+{"role": "drafter", "chapter_id": "ch02", "attempt": 0, "provider": "mock:mock-deterministic-v1", "prompt_sha256_16": "1e6006e547050d3e", "latency_ms": 0.1, "ok": true, "parse_try": 0}
+{"role": "drafter", "chapter_id": "ch03", "attempt": 0, "provider": "mock:mock-deterministic-v1", "prompt_sha256_16": "d807ba99c0b7a4f8", "latency_ms": 0.1, "ok": true, "parse_try": 0}
+{"role": "drafter", "chapter_id": "ch04", "attempt": 0, "provider": "mock:mock-deterministic-v1", "prompt_sha256_16": "b3b5857ff6c2a4ef", "latency_ms": 0.2, "ok": true, "parse_try": 0}
+{"role": "drafter", "chapter_id": "ch04", "attempt": 1, "provider": "mock:mock-deterministic-v1", "prompt_sha256_16": "5c0552588cb63c67", "latency_ms": 0.1, "ok": true, "parse_try": 0}
+{"role": "drafter", "chapter_id": "ch05", "attempt": 0, "provider": "mock:mock-deterministic-v1", "prompt_sha256_16": "1311c0d4b755cb21", "latency_ms": 0.1, "ok": true, "parse_try": 0}
+{"role": "drafter", "chapter_id": "ch06", "attempt": 0, "provider": "mock:mock-deterministic-v1", "prompt_sha256_16": "35c5b01bcc24a1a3", "latency_ms": 0.1, "ok": true, "parse_try": 0}
+{"role": "drafter", "chapter_id": "ch07", "attempt": 0, "provider": "mock:mock-deterministic-v1", "prompt_sha256_16": "3fd10df4e2cde5cd", "latency_ms": 0.1, "ok": true, "parse_try": 0}
+{"role": "drafter", "chapter_id": "ch07", "attempt": 1, "provider": "mock:mock-deterministic-v1", "prompt_sha256_16": "b78255028d2e2dd8", "latency_ms": 0.1, "ok": true, "parse_try": 0}
+{"role": "drafter", "chapter_id": "ch08", "attempt": 0, "provider": "mock:mock-deterministic-v1", "prompt_sha256_16": "63c8a085bb8e8f57", "latency_ms": 0.1, "ok": true, "parse_try": 0}
+{"role": "drafter", "chapter_id": "ch09", "attempt": 0, "provider": "mock:mock-deterministic-v1", "prompt_sha256_16": "8e934e4ce6297011", "latency_ms": 0.1, "ok": true, "parse_try": 0}
+{"role": "drafter", "chapter_id": "ch10", "attempt": 0, "provider": "mock:mock-deterministic-v1", "prompt_sha256_16": "4e3ff1a1714fd9f3", "latency_ms": 0.1, "ok": true, "parse_try": 0}
+{"role": "editor", "chapter_id": null, "attempt": null, "provider": "mock:mock-deterministic-v1", "prompt_sha256_16": "980bc2a1b6f9a3a3", "latency_ms": 0.0, "ok": true, "parse_try": 0}

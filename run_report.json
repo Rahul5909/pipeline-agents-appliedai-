@@ -1,0 +1,455 @@
+{
+  "pipeline_version": "1.0.0",
+  "generated_at_utc": "2026-12-13T16:27:59+00:00",
+  "provider": "mock:mock-deterministic-v1",
+  "organisation": "Example Institute of Technology (synthetic)",
+  "pass_threshold": 80,
+  "document_score": 100.0,
+  "all_passed": true,
+  "duration_s": 0.01,
+  "chapters": [
+    {
+      "chapter_id": "ch01",
+      "title": "Purpose, Scope and Definitions",
+      "status": "passed",
+      "error": null,
+      "revisions": 0,
+      "final_score": {
+        "score": 100.0,
+        "breakdown": {
+          "coverage": 30.0,
+          "citations": 25.0,
+          "actionability": 15.0,
+          "safety": 15.0,
+          "clarity": 15.0
+        },
+        "mean_sentence_words": 20.0,
+        "blocking_issues": [],
+        "passed": true
+      },
+      "attempts": [
+        {
+          "attempt": 0,
+          "score": {
+            "score": 100.0,
+            "breakdown": {
+              "coverage": 30.0,
+              "citations": 25.0,
+              "actionability": 15.0,
+              "safety": 15.0,
+              "clarity": 15.0
+            },
+            "mean_sentence_words": 20.0,
+            "blocking_issues": [],
+            "passed": true
+          },
+          "issues": []
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch02",
+      "title": "Roles and Responsibilities",
+      "status": "passed",
+      "error": null,
+      "revisions": 0,
+      "final_score": {
+        "score": 100.0,
+        "breakdown": {
+          "coverage": 30.0,
+          "citations": 25.0,
+          "actionability": 15.0,
+          "safety": 15.0,
+          "clarity": 15.0
+        },
+        "mean_sentence_words": 16.9,
+        "blocking_issues": [],
+        "passed": true
+      },
+      "attempts": [
+        {
+          "attempt": 0,
+          "score": {
+            "score": 100.0,
+            "breakdown": {
+              "coverage": 30.0,
+              "citations": 25.0,
+              "actionability": 15.0,
+              "safety": 15.0,
+              "clarity": 15.0
+            },
+            "mean_sentence_words": 16.9,
+            "blocking_issues": [],
+            "passed": true
+          },
+          "issues": []
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch03",
+      "title": "Recognising Warning Signs and Risk Triage",
+      "status": "passed",
+      "error": null,
+      "revisions": 0,
+      "final_score": {
+        "score": 100.0,
+        "breakdown": {
+          "coverage": 30.0,
+          "citations": 25.0,
+          "actionability": 15.0,
+          "safety": 15.0,
+          "clarity": 15.0
+        },
+        "mean_sentence_words": 17.1,
+        "blocking_issues": [],
+        "passed": true
+      },
+      "attempts": [
+        {
+          "attempt": 0,
+          "score": {
+            "score": 100.0,
+            "breakdown": {
+              "coverage": 30.0,
+              "citations": 25.0,
+              "actionability": 15.0,
+              "safety": 15.0,
+              "clarity": 15.0
+            },
+            "mean_sentence_words": 17.1,
+            "blocking_issues": [],
+            "passed": true
+          },
+          "issues": []
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch04",
+      "title": "Immediate Response to Imminent Risk",
+      "status": "passed",
+      "error": null,
+      "revisions": 1,
+      "final_score": {
+        "score": 100.0,
+        "breakdown": {
+          "coverage": 30.0,
+          "citations": 25.0,
+          "actionability": 15.0,
+          "safety": 15.0,
+          "clarity": 15.0
+        },
+        "mean_sentence_words": 17.8,
+        "blocking_issues": [],
+        "passed": true
+      },
+      "attempts": [
+        {
+          "attempt": 0,
+          "score": {
+            "score": 94.0,
+            "breakdown": {
+              "coverage": 24.0,
+              "citations": 25.0,
+              "actionability": 15.0,
+              "safety": 15.0,
+              "clarity": 15.0
+            },
+            "mean_sentence_words": 17.7,
+            "blocking_issues": [
+              "missing_required_element"
+            ],
+            "passed": false
+          },
+          "issues": [
+            {
+              "code": "missing_required_element",
+              "message": "Missing a section for required element 'notify_crisis_lead'.",
+              "blocking": true,
+              "element": "notify_crisis_lead"
+            }
+          ]
+        },
+        {
+          "attempt": 1,
+          "score": {
+            "score": 100.0,
+            "breakdown": {
+              "coverage": 30.0,
+              "citations": 25.0,
+              "actionability": 15.0,
+              "safety": 15.0,
+              "clarity": 15.0
+            },
+            "mean_sentence_words": 17.8,
+            "blocking_issues": [],
+            "passed": true
+          },
+          "issues": []
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch05",
+      "title": "Referral and Escalation Pathways",
+      "status": "passed",
+      "error": null,
+      "revisions": 0,
+      "final_score": {
+        "score": 100.0,
+        "breakdown": {
+          "coverage": 30.0,
+          "citations": 25.0,
+          "actionability": 15.0,
+          "safety": 15.0,
+          "clarity": 15.0
+        },
+        "mean_sentence_words": 18.4,
+        "blocking_issues": [],
+        "passed": true
+      },
+      "attempts": [
+        {
+          "attempt": 0,
+          "score": {
+            "score": 100.0,
+            "breakdown": {
+              "coverage": 30.0,
+              "citations": 25.0,
+              "actionability": 15.0,
+              "safety": 15.0,
+              "clarity": 15.0
+            },
+            "mean_sentence_words": 18.4,
+            "blocking_issues": [],
+            "passed": true
+          },
+          "issues": []
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch06",
+      "title": "Legal Rights, Capacity and Consent",
+      "status": "passed",
+      "error": null,
+      "revisions": 0,
+      "final_score": {
+        "score": 100.0,
+        "breakdown": {
+          "coverage": 30.0,
+          "citations": 25.0,
+          "actionability": 15.0,
+          "safety": 15.0,
+          "clarity": 15.0
+        },
+        "mean_sentence_words": 22.3,
+        "blocking_issues": [],
+        "passed": true
+      },
+      "attempts": [
+        {
+          "attempt": 0,
+          "score": {
+            "score": 100.0,
+            "breakdown": {
+              "coverage": 30.0,
+              "citations": 25.0,
+              "actionability": 15.0,
+              "safety": 15.0,
+              "clarity": 15.0
+            },
+            "mean_sentence_words": 22.3,
+            "blocking_issues": [],
+            "passed": true
+          },
+          "issues": []
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch07",
+      "title": "Confidentiality, Records and Data Protection",
+      "status": "passed",
+      "error": null,
+      "revisions": 1,
+      "final_score": {
+        "score": 100.0,
+        "breakdown": {
+          "coverage": 30.0,
+          "citations": 25.0,
+          "actionability": 15.0,
+          "safety": 15.0,
+          "clarity": 15.0
+        },
+        "mean_sentence_words": 14.7,
+        "blocking_issues": [],
+        "passed": true
+      },
+      "attempts": [
+        {
+          "attempt": 0,
+          "score": {
+            "score": 94.0,
+            "breakdown": {
+              "coverage": 24.0,
+              "citations": 25.0,
+              "actionability": 15.0,
+              "safety": 15.0,
+              "clarity": 15.0
+            },
+            "mean_sentence_words": 14.2,
+            "blocking_issues": [
+              "missing_required_element"
+            ],
+            "passed": false
+          },
+          "issues": [
+            {
+              "code": "missing_required_element",
+              "message": "Missing a section for required element 'retention'.",
+              "blocking": true,
+              "element": "retention"
+            }
+          ]
+        },
+        {
+          "attempt": 1,
+          "score": {
+            "score": 100.0,
+            "breakdown": {
+              "coverage": 30.0,
+              "citations": 25.0,
+              "actionability": 15.0,
+              "safety": 15.0,
+              "clarity": 15.0
+            },
+            "mean_sentence_words": 14.7,
+            "blocking_issues": [],
+            "passed": true
+          },
+          "issues": []
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch08",
+      "title": "Aftercare, Return to Study and Postvention",
+      "status": "passed",
+      "error": null,
+      "revisions": 0,
+      "final_score": {
+        "score": 100.0,
+        "breakdown": {
+          "coverage": 30.0,
+          "citations": 25.0,
+          "actionability": 15.0,
+          "safety": 15.0,
+          "clarity": 15.0
+        },
+        "mean_sentence_words": 17.5,
+        "blocking_issues": [],
+        "passed": true
+      },
+      "attempts": [
+        {
+          "attempt": 0,
+          "score": {
+            "score": 100.0,
+            "breakdown": {
+              "coverage": 30.0,
+              "citations": 25.0,
+              "actionability": 15.0,
+              "safety": 15.0,
+              "clarity": 15.0
+            },
+            "mean_sentence_words": 17.5,
+            "blocking_issues": [],
+            "passed": true
+          },
+          "issues": []
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch09",
+      "title": "Training, Drills and Safe Environment",
+      "status": "passed",
+      "error": null,
+      "revisions": 0,
+      "final_score": {
+        "score": 100.0,
+        "breakdown": {
+          "coverage": 30.0,
+          "citations": 25.0,
+          "actionability": 15.0,
+          "safety": 15.0,
+          "clarity": 15.0
+        },
+        "mean_sentence_words": 18.4,
+        "blocking_issues": [],
+        "passed": true
+      },
+      "attempts": [
+        {
+          "attempt": 0,
+          "score": {
+            "score": 100.0,
+            "breakdown": {
+              "coverage": 30.0,
+              "citations": 25.0,
+              "actionability": 15.0,
+              "safety": 15.0,
+              "clarity": 15.0
+            },
+            "mean_sentence_words": 18.4,
+            "blocking_issues": [],
+            "passed": true
+          },
+          "issues": []
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch10",
+      "title": "Governance, Reporting and SOP Review",
+      "status": "passed",
+      "error": null,
+      "revisions": 0,
+      "final_score": {
+        "score": 100.0,
+        "breakdown": {
+          "coverage": 30.0,
+          "citations": 25.0,
+          "actionability": 15.0,
+          "safety": 15.0,
+          "clarity": 15.0
+        },
+        "mean_sentence_words": 21.1,
+        "blocking_issues": [],
+        "passed": true
+      },
+      "attempts": [
+        {
+          "attempt": 0,
+          "score": {
+            "score": 100.0,
+            "breakdown": {
+              "coverage": 30.0,
+              "citations": 25.0,
+              "actionability": 15.0,
+              "safety": 15.0,
+              "clarity": 15.0
+            },
+            "mean_sentence_words": 21.1,
+            "blocking_issues": [],
+            "passed": true
+          },
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "llm_calls": 14
+}

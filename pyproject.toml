@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sop-pipeline"
+version = "1.0.0"
+description = "Multi-agent pipeline that generates a citation-backed Mental Wellness Crisis Response SOP"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+sop-pipeline = "sop_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sop_pipeline*"]
+
+[tool.setuptools.package-data]
+sop_pipeline = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

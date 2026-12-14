@@ -1,0 +1,840 @@
+{
+  "title": "Mental Wellness Crisis Response - Standard Operating Procedure",
+  "organisation": "Example Institute of Technology (synthetic)",
+  "sources_verified_on": "2026-12-13",
+  "executive_summary": "This SOP tells every member of Example Institute of Technology (synthetic) what to do when a student or staff member may be in a mental health crisis. It covers who is responsible, how to recognise risk, the immediate steps when someone may be in danger (call 112, stay with the person, inform the Crisis Lead), how to refer to Tele-MANAS (14416) and other services, the legal rights that must be respected, how information is kept confidential, how people are supported afterwards, and how the institution trains, reviews and improves. It applies the Supreme Court's 2025 interim guidelines for educational institutions and the Mental Healthcare Act, 2017.",
+  "chapters": [
+    {
+      "chapter_id": "ch01",
+      "title": "Purpose, Scope and Definitions",
+      "sections": [
+        {
+          "element": "purpose",
+          "heading": "Purpose",
+          "text": "This SOP sets out how Example Institute of Technology (synthetic) prevents, recognises and responds to mental health crises affecting students and staff. It exists so that any staff member can act quickly, safely and lawfully, and so that the person in distress is treated with dignity throughout.",
+          "steps": [
+            {
+              "owner": "Head of Institution",
+              "action": "Approve this SOP and make it publicly available on the institution website.",
+              "timeframe": "Within 30 days of adoption"
+            }
+          ],
+          "citations": [
+            "SC-SAHA-2025-G1"
+          ]
+        },
+        {
+          "element": "scope",
+          "heading": "Scope",
+          "text": "The SOP applies to all students, teaching and non-teaching staff, hostel staff, security staff and contractors on campus, in hostels and during institution-run activities off campus. It covers distress, self-harm, suicidal thoughts, suicide attempts and deaths, and acute crises caused by harassment, ragging or bullying.",
+          "steps": [
+            {
+              "owner": "Registrar",
+              "action": "Include the SOP in induction packs for new staff and contractors.",
+              "timeframe": "At every induction"
+            }
+          ],
+          "citations": [
+            "SC-SAHA-2025-G8"
+          ]
+        },
+        {
+          "element": "definitions",
+          "heading": "Definitions",
+          "text": "Mental health crisis: a situation where a person's distress puts their safety or functioning at serious risk. Imminent risk: a person may harm themselves or others now or very soon. Crisis Lead: the staff member who coordinates a crisis response. Postvention: support given to a community after a death by suicide or a serious attempt.",
+          "steps": [
+            {
+              "owner": "Wellness Committee",
+              "action": "Review the definitions for plain language each year.",
+              "timeframe": "Annually"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "element": "policy_basis",
+          "heading": "Policy and legal basis",
+          "text": "The Supreme Court of India directed all educational institutions to adopt a uniform mental health policy drawing on the UMMEED draft guidelines, MANODARPAN and the National Suicide Prevention Strategy, reviewed every year. The National Suicide Prevention Strategy calls for suicide prevention services, life-skills training and counselling in colleges and aims to cut suicide mortality by 10% by 2030. This SOP is the operational part of that policy at Example Institute of Technology (synthetic).",
+          "steps": [
+            {
+              "owner": "Wellness Committee",
+              "action": "Map each SOP chapter to the policy clause it implements and record it in the annual review.",
+              "timeframe": "Annually"
+            }
+          ],
+          "citations": [
+            "SC-SAHA-2025-G1",
+            "NSPS-2022"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch02",
+      "title": "Roles and Responsibilities",
+      "sections": [
+        {
+          "element": "crisis_team",
+          "heading": "Crisis Response Team",
+          "text": "A standing Crisis Response Team is formed with the Crisis Lead, the counsellor, the Chief Warden, the Medical Officer and the Head of Security. One deputy is named for each role so that the team can act at any hour.",
+          "steps": [
+            {
+              "owner": "Head of Institution",
+              "action": "Appoint team members and deputies in writing and publish a 24x7 on-call roster.",
+              "timeframe": "Start of each semester"
+            },
+            {
+              "owner": "Crisis Lead",
+              "action": "Test the on-call roster by phoning each member once a month.",
+              "timeframe": "Monthly"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "element": "counsellor",
+          "heading": "Counsellor",
+          "text": "Institutions with 100 or more students must have at least one qualified counsellor or psychologist. The counsellor leads assessment and care planning and keeps clinical notes separate from administrative records.",
+          "steps": [
+            {
+              "owner": "Counsellor",
+              "action": "Hold a follow-up session within 72 hours of any crisis contact.",
+              "timeframe": "Within 72 hours"
+            }
+          ],
+          "citations": [
+            "SC-SAHA-2025-G2"
+          ]
+        },
+        {
+          "element": "first_contact_staff",
+          "heading": "Any staff member (first contact)",
+          "text": "Any staff member may be the first person to notice a crisis. Their duties are to stay calm, keep the person safe, listen without judgement, and contact the Crisis Lead. They are not expected to diagnose or counsel.",
+          "steps": [
+            {
+              "owner": "Any staff member",
+              "action": "Follow Chapter 4 if there is imminent risk; otherwise inform the counsellor the same day.",
+              "timeframe": "Immediately / same day"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "element": "escalation_owner",
+          "heading": "Crisis Lead (escalation owner)",
+          "text": "The Crisis Lead owns every escalation decision, including calling emergency services, informing family and involving police. When the Crisis Lead cannot be reached in 10 minutes, the deputy takes over; if neither is reachable, the most senior staff member present acts and informs them later.",
+          "steps": [
+            {
+              "owner": "Crisis Lead",
+              "action": "Record each escalation decision and its reason in the incident log.",
+              "timeframe": "Within 24 hours"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "element": "external_linkages",
+          "heading": "External linkages",
+          "text": "Formal referral links are kept with a nearby hospital with psychiatric services, the district mental health programme and Tele-MANAS. Institutions with fewer students must establish formal referral linkages with external mental health professionals.",
+          "steps": [
+            {
+              "owner": "Registrar",
+              "action": "Sign or renew written referral arrangements and record contact names.",
+              "timeframe": "Annually"
+            }
+          ],
+          "citations": [
+            "SC-SAHA-2025-G2",
+            "TELEMANAS-PIB-2024"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch03",
+      "title": "Recognising Warning Signs and Risk Triage",
+      "sections": [
+        {
+          "element": "warning_signs",
+          "heading": "Warning signs",
+          "text": "Warning signs include talking about wanting to die or being a burden, withdrawing from friends, sudden drops in attendance or grades, giving away belongings, marked changes in sleep or eating, increased alcohol or drug use, and sudden calm after a period of distress. Recent loss, exam failure, harassment or bullying increase concern.",
+          "steps": [
+            {
+              "owner": "Faculty mentors",
+              "action": "Raise any warning sign with the counsellor the same day, even if unsure.",
+              "timeframe": "Same day"
+            }
+          ],
+          "citations": [
+            "SC-SAHA-2025-G6"
+          ]
+        },
+        {
+          "element": "risk_levels",
+          "heading": "Risk levels",
+          "text": "Level 1 (concern): distress without thoughts of self-harm; refer to the counsellor. Level 2 (elevated): thoughts of self-harm or suicide without a plan or immediate intent; same-day counsellor assessment and a safety plan. Level 3 (imminent): intent, a plan, recent self-harm or inability to stay safe; follow Chapter 4 immediately.",
+          "steps": [
+            {
+              "owner": "First contact staff",
+              "action": "Assign a provisional risk level and act on it; when unsure, choose the higher level.",
+              "timeframe": "Immediately"
+            },
+            {
+              "owner": "Counsellor",
+              "action": "Confirm or revise the risk level after assessment.",
+              "timeframe": "Same day"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "element": "conversation_guide",
+          "heading": "How to talk with the person",
+          "text": "Find a private, safe place. Ask directly and calmly whether the person is thinking about suicide; asking does not put the idea in their mind. Listen, avoid arguing or lecturing, and explain what help is available. Respect the person's own choices about their care: a person is presumed to have capacity to make mental healthcare decisions, and a choice others disagree with does not by itself mean they lack capacity.",
+          "steps": [
+            {
+              "owner": "First contact staff",
+              "action": "Use the conversation guide and explain honestly what will be shared and with whom.",
+              "timeframe": "During first contact"
+            }
+          ],
+          "citations": [
+            "MHCA-2017-S4"
+          ]
+        },
+        {
+          "element": "documentation_trigger",
+          "heading": "When to record",
+          "text": "Every Level 2 or Level 3 concern must be recorded in the confidential incident log. Level 1 concerns are recorded by the counsellor only if a session takes place. Records follow Chapter 7.",
+          "steps": [
+            {
+              "owner": "Counsellor",
+              "action": "Create an incident log entry with date, risk level, actions and owner.",
+              "timeframe": "Within 24 hours"
+            }
+          ],
+          "citations": [
+            "SC-SAHA-2025-G10"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch04",
+      "title": "Immediate Response to Imminent Risk",
+      "sections": [
+        {
+          "element": "ensure_safety",
+          "heading": "Step 1: Make the situation safe",
+          "text": "Check for immediate danger to the person, yourself and others. Move others away, keep calm and, only if it is safe to do so, reduce access to anything that could be used to cause harm. Do not put yourself at risk.",
+          "steps": [
+            {
+              "owner": "First responder",
+              "action": "Assess danger and clear the area of bystanders.",
+              "timeframe": "First minute"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "element": "call_emergency",
+          "heading": "Step 2: Call 112",
+          "text": "If there is a risk to life, call 112, India's single emergency number for police, fire and health services. 112 can also be reached by SMS, the phone's panic button or the 112 India app. Give the exact location on campus and send someone to meet responders at the gate.",
+          "steps": [
+            {
+              "owner": "First responder",
+              "action": "Call 112 and send a second person to guide responders.",
+              "timeframe": "Within 2 minutes"
+            }
+          ],
+          "citations": [
+            "ERSS-112"
+          ]
+        },
+        {
+          "element": "stay_with_person",
+          "heading": "Step 3: Stay with the person",
+          "text": "Never leave a person at imminent risk alone. Keep talking calmly and listen. If there is no immediate threat to life but the person needs urgent support, call Tele-MANAS on 14416, the free 24x7 national mental health helpline, together with the person.",
+          "steps": [
+            {
+              "owner": "First responder",
+              "action": "Stay with the person until handover to emergency or medical staff.",
+              "timeframe": "Until handover"
+            }
+          ],
+          "citations": [
+            "TELEMANAS-PIB-2024"
+          ]
+        },
+        {
+          "element": "medical_emergency",
+          "heading": "Step 4: Medical emergency and transfer",
+          "text": "If the person is injured or has taken a harmful substance, call the campus Medical Officer and 112 at once. A registered medical practitioner may give emergency treatment to prevent danger to the person or others; this treatment is limited to 72 hours or until assessment at a mental health establishment, and includes transport to the nearest mental health establishment for assessment.",
+          "steps": [
+            {
+              "owner": "Medical Officer",
+              "action": "Provide first aid, arrange transfer and hand over a short written note to the receiving hospital.",
+              "timeframe": "Immediately"
+            }
+          ],
+          "citations": [
+            "MHCA-2017-S94",
+            "ERSS-112"
+          ]
+        },
+        {
+          "element": "notify_crisis_lead",
+          "heading": "Step 5: Notify the Crisis Lead",
+          "text": "As soon as emergency services have been called, inform the Crisis Lead (or deputy) by phone. The Crisis Lead coordinates family contact, accompanies or assigns a staff member to go to hospital, and opens the incident log.",
+          "steps": [
+            {
+              "owner": "First responder",
+              "action": "Phone the Crisis Lead on-call number.",
+              "timeframe": "Within 10 minutes"
+            },
+            {
+              "owner": "Crisis Lead",
+              "action": "Open the incident log and assign a staff member to accompany the person.",
+              "timeframe": "Within 30 minutes"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch05",
+      "title": "Referral and Escalation Pathways",
+      "sections": [
+        {
+          "element": "helplines",
+          "heading": "Helplines",
+          "text": "Emergency (police, fire, ambulance): 112. National mental health helpline Tele-MANAS: 14416 or 1-800-891-4416, toll-free with support in many languages. The Supreme Court requires helpline numbers, including Tele-MANAS, to be displayed prominently in hostels, classrooms, common areas and on the website.",
+          "steps": [
+            {
+              "owner": "Chief Warden",
+              "action": "Check every notice board and the website for correct helpline numbers.",
+              "timeframe": "Monthly"
+            }
+          ],
+          "citations": [
+            "ERSS-112",
+            "TELEMANAS-PIB-2024-NUM",
+            "SC-SAHA-2025-G5"
+          ]
+        },
+        {
+          "element": "external_referral",
+          "heading": "Referral to external services",
+          "text": "Institutions must have written protocols for immediate referral to mental health services, hospitals and suicide prevention helplines. The counsellor refers to the linked hospital or district mental health programme when specialist assessment or medication may be needed, explains the referral to the person and, with consent, shares a referral note.",
+          "steps": [
+            {
+              "owner": "Counsellor",
+              "action": "Make the referral, book the first appointment and confirm attendance.",
+              "timeframe": "Within 48 hours (same day for Level 3)"
+            }
+          ],
+          "citations": [
+            "SC-SAHA-2025-G5"
+          ]
+        },
+        {
+          "element": "police_involvement",
+          "heading": "When police are involved",
+          "text": "Police may respond through 112. The officer in charge of a police station has a duty to take under protection a person believed to be at risk to themselves or others because of mental illness and to arrange assessment at a public health establishment; such a person must not be held in a police lock-up or prison. Staff should explain this to the person and accompany them where possible.",
+          "steps": [
+            {
+              "owner": "Crisis Lead",
+              "action": "Assign a staff member to accompany the person and liaise with police.",
+              "timeframe": "Immediately"
+            }
+          ],
+          "citations": [
+            "MHCA-2017-S100",
+            "ERSS-112"
+          ]
+        },
+        {
+          "element": "hospital_transfer",
+          "heading": "Hospital transfer",
+          "text": "For Level 3 risk with medical concerns, transfer is by ambulance through 112 or the campus ambulance. A staff member travels with the person, carries a brief handover note and stays until clinical staff take over.",
+          "steps": [
+            {
+              "owner": "Medical Officer",
+              "action": "Prepare the handover note with observations, time of events and any substance involved.",
+              "timeframe": "Before departure"
+            }
+          ],
+          "citations": [
+            "ERSS-112"
+          ]
+        },
+        {
+          "element": "escalation_matrix",
+          "heading": "Escalation matrix",
+          "text": "Level 1: first contact staff to counsellor, same day. Level 2: counsellor assessment and safety plan same day; inform Crisis Lead. Level 3: call 112 at once, stay with the person, notify Crisis Lead within 10 minutes; Crisis Lead informs Head of Institution within 1 hour. Harassment, ragging or bullying reports are escalated to the Crisis Lead immediately whatever the risk level.",
+          "steps": [
+            {
+              "owner": "Crisis Lead",
+              "action": "Print the matrix on the back of every staff ID card and in every warden's office.",
+              "timeframe": "Start of each semester"
+            }
+          ],
+          "citations": [
+            "SC-SAHA-2025-G8"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch06",
+      "title": "Legal Rights, Capacity and Consent",
+      "sections": [
+        {
+          "element": "capacity_consent",
+          "heading": "Capacity and consent",
+          "text": "Every person is presumed to have capacity to make decisions about their mental healthcare. Staff must seek the person's consent before sharing information or arranging non-emergency care, and must respect their choices even when staff disagree.",
+          "steps": [
+            {
+              "owner": "Counsellor",
+              "action": "Record consent decisions and the information given to the person.",
+              "timeframe": "At each decision"
+            }
+          ],
+          "citations": [
+            "MHCA-2017-S4"
+          ]
+        },
+        {
+          "element": "attempt_not_crime",
+          "heading": "A suicide attempt is a sign of severe stress, not a crime to report",
+          "text": "Under the Mental Healthcare Act a person who attempts suicide is presumed, unless proved otherwise, to have severe stress and must not be tried or punished under Section 309 of the Indian Penal Code. The Government has a duty to provide care, treatment and rehabilitation to reduce the risk of another attempt. Staff must never threaten disciplinary or legal action against a person who has attempted suicide.",
+          "steps": [
+            {
+              "owner": "Head of Institution",
+              "action": "Ensure no disciplinary process is started because of a suicide attempt.",
+              "timeframe": "Always"
+            }
+          ],
+          "citations": [
+            "MHCA-2017-S115"
+          ]
+        },
+        {
+          "element": "emergency_treatment_limits",
+          "heading": "Emergency treatment",
+          "text": "Emergency treatment without consent may be given only by a registered medical practitioner to prevent danger to the person or others. It is limited to 72 hours or until assessment at a mental health establishment. Non-medical staff must not restrain or treat a person beyond what is needed to keep everyone safe until help arrives.",
+          "steps": [
+            {
+              "owner": "Medical Officer",
+              "action": "Document the reason for any emergency treatment and the time it started.",
+              "timeframe": "Immediately"
+            }
+          ],
+          "citations": [
+            "MHCA-2017-S94"
+          ]
+        },
+        {
+          "element": "minors_guardians",
+          "heading": "Students under 18",
+          "text": "For students under 18, parents or lawful guardians are informed of any Level 2 or Level 3 concern unless doing so would put the student at greater risk, in which case the Crisis Lead decides with the counsellor and records why. Processing a child's personal data requires verifiable consent of a parent or lawful guardian, and processing likely to harm a child's well-being is prohibited.",
+          "steps": [
+            {
+              "owner": "Crisis Lead",
+              "action": "Decide on guardian contact, record the reason and inform the counsellor.",
+              "timeframe": "Within 2 hours of a Level 3 event"
+            }
+          ],
+          "citations": [
+            "DPDP-2023-S9"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch07",
+      "title": "Confidentiality, Records and Data Protection",
+      "sections": [
+        {
+          "element": "confidentiality_limits",
+          "heading": "Confidentiality and its limits",
+          "text": "A person with mental illness has a legal right to confidentiality about their mental health, care and treatment. Staff must not promise absolute secrecy. Information may be shared without consent only when needed to protect someone from serious harm, and only with those who need it to act.",
+          "steps": [
+            {
+              "owner": "All staff",
+              "action": "Tell the person at the start what may need to be shared and why.",
+              "timeframe": "First contact"
+            }
+          ],
+          "citations": [
+            "MHCA-2017-S23"
+          ]
+        },
+        {
+          "element": "information_sharing",
+          "heading": "Who may receive information",
+          "text": "Inside the institution, information is shared only with the Crisis Response Team on a need-to-know basis. Faculty receive only what they need to make academic adjustments, not clinical details. Families and external agencies receive information with consent, or without it only under the serious-harm exception.",
+          "steps": [
+            {
+              "owner": "Crisis Lead",
+              "action": "Log every disclosure: who, what, when and why.",
+              "timeframe": "Within 24 hours"
+            }
+          ],
+          "citations": [
+            "MHCA-2017-S23"
+          ]
+        },
+        {
+          "element": "record_keeping",
+          "heading": "Record keeping",
+          "text": "Clinical notes are kept by the counsellor separately from administrative files. The incident log records facts, decisions and owners, not opinions. Anonymised records are kept so that the institution can submit an annual report to its regulator.",
+          "steps": [
+            {
+              "owner": "Counsellor",
+              "action": "Keep clinical notes in the restricted counselling system only.",
+              "timeframe": "Ongoing"
+            }
+          ],
+          "citations": [
+            "SC-SAHA-2025-G10"
+          ]
+        },
+        {
+          "element": "data_security",
+          "heading": "Data security",
+          "text": "Digital crisis records are personal data. The institution must take reasonable security safeguards to prevent breaches, including role-based access, encryption at rest and an access log.",
+          "steps": [
+            {
+              "owner": "IT Head",
+              "action": "Review access rights to crisis records.",
+              "timeframe": "Every quarter"
+            }
+          ],
+          "citations": [
+            "DPDP-2023-S8"
+          ]
+        },
+        {
+          "element": "retention",
+          "heading": "Retention and erasure",
+          "text": "Personal data is erased once the purpose is no longer served, subject to any retention required by law. Identifiable incident records are reviewed for erasure after the student leaves; anonymised statistics are kept for reporting.",
+          "steps": [
+            {
+              "owner": "Registrar",
+              "action": "Run the retention review and record what was erased.",
+              "timeframe": "Annually"
+            }
+          ],
+          "citations": [
+            "DPDP-2023-S8"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch08",
+      "title": "Aftercare, Return to Study and Postvention",
+      "sections": [
+        {
+          "element": "aftercare_plan",
+          "heading": "Aftercare plan",
+          "text": "After any Level 3 event the counsellor agrees a written aftercare plan with the person, covering follow-up sessions, external treatment, a named staff contact and warning signs to watch for. The duty to provide care and rehabilitation after a suicide attempt recognises that the period after an attempt carries higher risk.",
+          "steps": [
+            {
+              "owner": "Counsellor",
+              "action": "Agree and share the aftercare plan with the person.",
+              "timeframe": "Before return to campus"
+            }
+          ],
+          "citations": [
+            "MHCA-2017-S115"
+          ]
+        },
+        {
+          "element": "return_to_study",
+          "heading": "Return to study",
+          "text": "Return is planned with the person, not imposed. Reasonable adjustments may include deadline extensions, reduced load, exam rescheduling or a change of hostel room. No academic penalty follows from absence caused by a crisis.",
+          "steps": [
+            {
+              "owner": "Head of Department",
+              "action": "Approve academic adjustments recommended by the counsellor.",
+              "timeframe": "Within 5 working days"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "element": "peer_support",
+          "heading": "Peer and community support",
+          "text": "Friends, roommates and classmates affected by a crisis are offered group and individual support sessions. Where the crisis involved harassment, ragging or bullying, the affected person receives psychosocial support and protection from retaliation.",
+          "steps": [
+            {
+              "owner": "Counsellor",
+              "action": "Offer support sessions to affected peers.",
+              "timeframe": "Within 48 hours"
+            }
+          ],
+          "citations": [
+            "SC-SAHA-2025-G8"
+          ]
+        },
+        {
+          "element": "safe_communication",
+          "heading": "Safe communication after a death or serious attempt",
+          "text": "Communications follow WHO guidance on responsible messaging: give facts without detail of the method or location, avoid sensational or simplistic explanations, use non-stigmatising words such as 'died by suicide', share stories of hope and recovery, and always include where to get help, including Tele-MANAS 14416. Only the designated spokesperson speaks to media.",
+          "steps": [
+            {
+              "owner": "Communications Officer",
+              "action": "Check every message against the WHO checklist and include helpline details.",
+              "timeframe": "Before release"
+            }
+          ],
+          "citations": [
+            "WHO-MEDIA-2023",
+            "TELEMANAS-PIB-2024"
+          ]
+        },
+        {
+          "element": "staff_debrief",
+          "heading": "Staff debrief",
+          "text": "Staff involved in a crisis are offered a confidential debrief and access to counselling. The debrief focuses on wellbeing and learning, not blame.",
+          "steps": [
+            {
+              "owner": "Crisis Lead",
+              "action": "Hold a staff debrief.",
+              "timeframe": "Within 72 hours"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch09",
+      "title": "Training, Drills and Safe Environment",
+      "sections": [
+        {
+          "element": "training_schedule",
+          "heading": "Training schedule",
+          "text": "All teaching and non-teaching staff complete certified mental health training at least twice a year, covering psychological first aid, recognising warning signs, responding to self-harm and using referral routes. Hostel, security and mess staff are included.",
+          "steps": [
+            {
+              "owner": "Wellness Committee",
+              "action": "Schedule two certified training rounds and track attendance.",
+              "timeframe": "Each semester"
+            }
+          ],
+          "citations": [
+            "SC-SAHA-2025-G6"
+          ]
+        },
+        {
+          "element": "drill_scenarios",
+          "heading": "Tabletop drills",
+          "text": "The Crisis Response Team runs a tabletop drill each term using synthetic scenarios only, such as a late-night hostel call, a distressed message on a class group, or a report of ragging. Drills test the on-call roster, the escalation matrix and handover notes.",
+          "steps": [
+            {
+              "owner": "Crisis Lead",
+              "action": "Run one tabletop drill and record lessons learned.",
+              "timeframe": "Each term"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "element": "environmental_safety",
+          "heading": "Safe environment",
+          "text": "Residential institutions must install safety devices on ceiling fans or equivalent and restrict access to rooftops, balconies and other high-risk areas. Estates staff inspect hostels and buildings each semester.",
+          "steps": [
+            {
+              "owner": "Estates Officer",
+              "action": "Inspect and report environmental safety measures.",
+              "timeframe": "Each semester"
+            }
+          ],
+          "citations": [
+            "SC-SAHA-2025-G14"
+          ]
+        },
+        {
+          "element": "helpline_display",
+          "heading": "Helpline display",
+          "text": "Helpline numbers, including Tele-MANAS, are displayed prominently in hostels, classrooms, common areas and on the website, as the Supreme Court requires.",
+          "steps": [
+            {
+              "owner": "Chief Warden",
+              "action": "Audit all displays and replace missing or outdated notices.",
+              "timeframe": "Monthly"
+            }
+          ],
+          "citations": [
+            "SC-SAHA-2025-G5"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch10",
+      "title": "Governance, Reporting and SOP Review",
+      "sections": [
+        {
+          "element": "incident_review",
+          "heading": "Incident review",
+          "text": "Every Level 3 event is reviewed by the Crisis Response Team within 14 days using a no-blame format: what happened, what worked, what did not and what will change. Personal details are removed from the review record.",
+          "steps": [
+            {
+              "owner": "Crisis Lead",
+              "action": "Chair the review and assign each action an owner and deadline.",
+              "timeframe": "Within 14 days"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "element": "annual_report",
+          "heading": "Annual report to the regulator",
+          "text": "The institution maintains anonymised records and submits an annual report on wellness interventions, referrals, training and related activities to its regulatory authority.",
+          "steps": [
+            {
+              "owner": "Registrar",
+              "action": "Compile and submit the annual report.",
+              "timeframe": "Annually"
+            }
+          ],
+          "citations": [
+            "SC-SAHA-2025-G10"
+          ]
+        },
+        {
+          "element": "indicators",
+          "heading": "Indicators",
+          "text": "The Wellness Committee tracks: share of staff trained in the last six months, median time from Level 3 report to Crisis Lead contact, share of referrals with a confirmed first appointment, helpline display audit results and drill completion. These support the national aim of reducing suicide mortality.",
+          "steps": [
+            {
+              "owner": "Wellness Committee",
+              "action": "Review indicators and act on any that worsen.",
+              "timeframe": "Each quarter"
+            }
+          ],
+          "citations": [
+            "NSPS-2022"
+          ]
+        },
+        {
+          "element": "sop_revision",
+          "heading": "Revising this SOP",
+          "text": "The mental health policy and this SOP are reviewed every year and made publicly available. Urgent changes after an incident review or a change in law may be made at any time by the Crisis Lead with the Head of Institution's approval.",
+          "steps": [
+            {
+              "owner": "Wellness Committee",
+              "action": "Publish the revised SOP with a change log.",
+              "timeframe": "Annually"
+            }
+          ],
+          "citations": [
+            "SC-SAHA-2025-G1"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "DPDP-2023-S8",
+      "reference": "Parliament of India / Ministry of Electronics and Information Technology. Digital Personal Data Protection Act, 2023 (Act No. 22 of 2023). 2023-08-11. Section 8(5) and 8(7) - reasonable security safeguards; erasure when purpose is served. https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf",
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf"
+    },
+    {
+      "id": "DPDP-2023-S9",
+      "reference": "Parliament of India / Ministry of Electronics and Information Technology. Digital Personal Data Protection Act, 2023 (Act No. 22 of 2023). 2023-08-11. Section 9(1)-(3) - processing of personal data of children. https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf",
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf"
+    },
+    {
+      "id": "ERSS-112",
+      "reference": "Ministry of Home Affairs, Government of India. Emergency Response Support System (ERSS) - About. 2019-02-19. About page; PIB release of 19 Feb 2019 (PRID 1565197). https://112.gov.in/about",
+      "url": "https://112.gov.in/about"
+    },
+    {
+      "id": "MHCA-2017-S100",
+      "reference": "Parliament of India / Ministry of Health and Family Welfare. Mental Healthcare Act, 2017 (Act No. 10 of 2017). 2017-04-07 (in force 2018-05-29). Section 100 - Duties of police officers in respect of persons with mental illness, sub-sections (1) and (4). https://qps.nhsrcindia.org/sites/default/files/2022-01/THE%20MENTAL%20HEALTHCARE%20ACT%2C%202017.pdf",
+      "url": "https://qps.nhsrcindia.org/sites/default/files/2022-01/THE%20MENTAL%20HEALTHCARE%20ACT%2C%202017.pdf"
+    },
+    {
+      "id": "MHCA-2017-S115",
+      "reference": "Parliament of India / Ministry of Health and Family Welfare. Mental Healthcare Act, 2017 (Act No. 10 of 2017). 2017-04-07 (in force 2018-05-29). Section 115 - Presumption of severe stress in case of attempt to commit suicide, sub-sections (1) and (2). https://qps.nhsrcindia.org/sites/default/files/2022-01/THE%20MENTAL%20HEALTHCARE%20ACT%2C%202017.pdf",
+      "url": "https://qps.nhsrcindia.org/sites/default/files/2022-01/THE%20MENTAL%20HEALTHCARE%20ACT%2C%202017.pdf"
+    },
+    {
+      "id": "MHCA-2017-S23",
+      "reference": "Parliament of India / Ministry of Health and Family Welfare. Mental Healthcare Act, 2017 (Act No. 10 of 2017). 2017-04-07 (in force 2018-05-29). Section 23 - Right to confidentiality (sub-section 1). https://qps.nhsrcindia.org/sites/default/files/2022-01/THE%20MENTAL%20HEALTHCARE%20ACT%2C%202017.pdf",
+      "url": "https://qps.nhsrcindia.org/sites/default/files/2022-01/THE%20MENTAL%20HEALTHCARE%20ACT%2C%202017.pdf"
+    },
+    {
+      "id": "MHCA-2017-S4",
+      "reference": "Parliament of India / Ministry of Health and Family Welfare. Mental Healthcare Act, 2017 (Act No. 10 of 2017). 2017-04-07 (in force 2018-05-29). Section 4 - Capacity to make mental healthcare and treatment decisions. https://qps.nhsrcindia.org/sites/default/files/2022-01/THE%20MENTAL%20HEALTHCARE%20ACT%2C%202017.pdf",
+      "url": "https://qps.nhsrcindia.org/sites/default/files/2022-01/THE%20MENTAL%20HEALTHCARE%20ACT%2C%202017.pdf"
+    },
+    {
+      "id": "MHCA-2017-S94",
+      "reference": "Parliament of India / Ministry of Health and Family Welfare. Mental Healthcare Act, 2017 (Act No. 10 of 2017). 2017-04-07 (in force 2018-05-29). Section 94 - Emergency treatment, sub-sections (1) and (4) and Explanation. https://qps.nhsrcindia.org/sites/default/files/2022-01/THE%20MENTAL%20HEALTHCARE%20ACT%2C%202017.pdf",
+      "url": "https://qps.nhsrcindia.org/sites/default/files/2022-01/THE%20MENTAL%20HEALTHCARE%20ACT%2C%202017.pdf"
+    },
+    {
+      "id": "NSPS-2022",
+      "reference": "Ministry of Health and Family Welfare, Government of India. National Suicide Prevention Strategy. 2022-11-21. Objectives - suicide prevention services, life skills and counselling in schools and colleges; target of 10% reduction in suicide mortality by 2030. https://mohfw.gov.in/sites/default/files/National%20Suicide%20Prevention%20Strategy.pdf",
+      "url": "https://mohfw.gov.in/sites/default/files/National%20Suicide%20Prevention%20Strategy.pdf"
+    },
+    {
+      "id": "SC-SAHA-2025-G1",
+      "reference": "Supreme Court of India. Sukdeb Saha v. State of Andhra Pradesh & Ors. (judgment dated 25 July 2025). 2025-07-25. Para 35, Guideline I (p. 3) - uniform mental health policy. https://api.sci.gov.in/supremecourt/2024/18489/18489_2024_3_1502_62660_Order_25-Jul-2025.pdf",
+      "url": "https://api.sci.gov.in/supremecourt/2024/18489/18489_2024_3_1502_62660_Order_25-Jul-2025.pdf"
+    },
+    {
+      "id": "SC-SAHA-2025-G10",
+      "reference": "Supreme Court of India. Sukdeb Saha v. State of Andhra Pradesh & Ors. (judgment dated 25 July 2025). 2025-07-25. Para 35, Guideline X (p. 5) - anonymised records and annual reporting. https://api.sci.gov.in/supremecourt/2024/18489/18489_2024_3_1502_62660_Order_25-Jul-2025.pdf",
+      "url": "https://api.sci.gov.in/supremecourt/2024/18489/18489_2024_3_1502_62660_Order_25-Jul-2025.pdf"
+    },
+    {
+      "id": "SC-SAHA-2025-G14",
+      "reference": "Supreme Court of India. Sukdeb Saha v. State of Andhra Pradesh & Ors. (judgment dated 25 July 2025). 2025-07-25. Para 35, Guideline XIV (p. 6) - environmental safety in residential institutions. https://api.sci.gov.in/supremecourt/2024/18489/18489_2024_3_1502_62660_Order_25-Jul-2025.pdf",
+      "url": "https://api.sci.gov.in/supremecourt/2024/18489/18489_2024_3_1502_62660_Order_25-Jul-2025.pdf"
+    },
+    {
+      "id": "SC-SAHA-2025-G2",
+      "reference": "Supreme Court of India. Sukdeb Saha v. State of Andhra Pradesh & Ors. (judgment dated 25 July 2025). 2025-07-25. Para 35, Guideline II (pp. 3-4) - counsellors and referral linkages. https://api.sci.gov.in/supremecourt/2024/18489/18489_2024_3_1502_62660_Order_25-Jul-2025.pdf",
+      "url": "https://api.sci.gov.in/supremecourt/2024/18489/18489_2024_3_1502_62660_Order_25-Jul-2025.pdf"
+    },
+    {
+      "id": "SC-SAHA-2025-G5",
+      "reference": "Supreme Court of India. Sukdeb Saha v. State of Andhra Pradesh & Ors. (judgment dated 25 July 2025). 2025-07-25. Para 35, Guideline V (p. 4) - written referral protocols and helpline display. https://api.sci.gov.in/supremecourt/2024/18489/18489_2024_3_1502_62660_Order_25-Jul-2025.pdf",
+      "url": "https://api.sci.gov.in/supremecourt/2024/18489/18489_2024_3_1502_62660_Order_25-Jul-2025.pdf"
+    },
+    {
+      "id": "SC-SAHA-2025-G6",
+      "reference": "Supreme Court of India. Sukdeb Saha v. State of Andhra Pradesh & Ors. (judgment dated 25 July 2025). 2025-07-25. Para 35, Guideline VI (p. 4) - mandatory staff training. https://api.sci.gov.in/supremecourt/2024/18489/18489_2024_3_1502_62660_Order_25-Jul-2025.pdf",
+      "url": "https://api.sci.gov.in/supremecourt/2024/18489/18489_2024_3_1502_62660_Order_25-Jul-2025.pdf"
+    },
+    {
+      "id": "SC-SAHA-2025-G8",
+      "reference": "Supreme Court of India. Sukdeb Saha v. State of Andhra Pradesh & Ors. (judgment dated 25 July 2025). 2025-07-25. Para 35, Guideline VIII (pp. 4-5) - confidential reporting and immediate response. https://api.sci.gov.in/supremecourt/2024/18489/18489_2024_3_1502_62660_Order_25-Jul-2025.pdf",
+      "url": "https://api.sci.gov.in/supremecourt/2024/18489/18489_2024_3_1502_62660_Order_25-Jul-2025.pdf"
+    },
+    {
+      "id": "TELEMANAS-PIB-2024",
+      "reference": "Press Information Bureau, Ministry of Health and Family Welfare. Tele MANAS: Revolutionizing Mental Health Care in India (PIB backgrounder). 2024-10-13. Introduction - helpline 14416, launch 10 Oct 2022. https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/oct/doc20241013415701.pdf",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/oct/doc20241013415701.pdf"
+    },
+    {
+      "id": "TELEMANAS-PIB-2024-NUM",
+      "reference": "Press Information Bureau, Ministry of Health and Family Welfare. Tele MANAS helpline numbers (PIB release, PRID 2022057). 2024-05-29. Press release body - toll-free numbers 14416 and 1-800-891-4416, multi-language. https://pib.gov.in/PressReleasePage.aspx?PRID=2022057",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2022057"
+    },
+    {
+      "id": "WHO-MEDIA-2023",
+      "reference": "World Health Organization and International Association for Suicide Prevention. Preventing suicide: a resource for media professionals, update 2023. 2023-09-12. Section 'Responsible reporting on suicide: Dos and Don'ts' (p. 11 onward); ISBN 9789240076846. https://www.who.int/publications/i/item/9789240076846",
+      "url": "https://www.who.int/publications/i/item/9789240076846"
+    }
+  ]
+}
